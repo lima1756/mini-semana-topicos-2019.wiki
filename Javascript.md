@@ -13,7 +13,6 @@
 * [Objetos](#Objetos)
 * [Funciones](#Funciones)
 * [El objeto document](#El-objeto-document)
-* [Clases](#Clases)
 * [Promesas](#Promesas)
 * [Callbacks](#Callbacks)
 
@@ -146,11 +145,33 @@ Los objetos pueden tener [funciones](#Funciones) especificas del objeto.
 
 ## El objeto document
 
-[info1](https://www.w3schools.com/js/js_htmldom_document.asp)
-[info2](https://www.w3schools.com/jsref/dom_obj_document.asp)
+El objeto document es un objeto de JS que permite alterar el HTML desde código.
+
+[Ver más 1](https://www.w3schools.com/js/js_htmldom_document.asp)
+
+[Ver más 2](https://www.w3schools.com/jsref/dom_obj_document.asp)
 
 ## Promesas
 
-## Clases
+Son funciones de JS que se ejecutan y se quedan esperando una respuesta de algun otro lugar y mientras tanto se continua ejecutando otro código.
+
+La estructura que tiene es:
+
+> funcion().then(\
+function(valores_que_regresa){\
+    // Lo que quieras que ejecute con lo que regresa\
+    \
+}).catch(function(error)\
+    // Si hay un error lo atrapa y ejecutas lo que necesites en este caso\
+    \
+));\
+// Mientras espera una respuesta de la función anterior ejecuta todo el código después de la funcion catch
 
 ## Callbacks
+
+Los callbacks son funciones que son pasadas con elementos a otras funciones (como si fueran variables), esto con el objetivo de ejecutarlas dentro de esta segunda función. Un ejemplo seria:
+
+> function nuestro_callback(){ console.log("callback"); }\
+function funcion2_que_llama_al_callback(recibe_una_funcion){ recibe_una_funcion(); }\
+funcion2_que_llama_al_callback(nuestro_callback);\
+// Esto imprimiria lo que hay en el callback sin ejecutarlo directamente
