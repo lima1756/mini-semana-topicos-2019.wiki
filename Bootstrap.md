@@ -3,7 +3,7 @@
 ## Indice
 
 * [Acerca del framework](#Acerca-Del-Framework)
-* [Documentación](#Documentacion)
+* [Documentación](#Documentación)
 
 ## Acerca del framework
 
